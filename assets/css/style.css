@@ -1,0 +1,254 @@
+/* Minimal stylesheets to clone layout from screenshot with animations */
+:root {
+  --brand: #6b2f7a;
+  --accent: #3b9b3b;
+  --muted: #f3f3f3;
+  --card: #ffffff;
+}
+* {
+  box-sizing: border-box;
+  font-family: "Nunito", system-ui, Segoe UI, Roboto, Arial, sans-serif;
+}
+body {
+  margin: 0;
+  background: #f6f6f6;
+  color: #333;
+}
+.site-header .topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, var(--brand), #8a3fa7);
+  color: #fff;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo img {
+  width: 68px;
+  height: 68px;
+  background: linear-gradient(45deg, #fff3 10%, #fff2 90%);
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.title {
+  font-weight: 700;
+  font-size: 20px;
+}
+.search input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.search button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  background: #fff;
+  color: var(--brand);
+  cursor: pointer;
+}
+.main-nav {
+  background: #fff;
+}
+.main-nav ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 10px 24px;
+  overflow: auto;
+}
+.main-nav li {
+  padding: 8px 14px;
+  border-radius: 4px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.22s;
+}
+.main-nav li:hover {
+  background: var(--muted);
+  transform: translateY(-2px);
+  color: var(--brand);
+}
+#banner img {
+  width: 100%;
+  height: auto;
+  /* background-image: linear-gradient(90deg, #e9f6ff, #f6e9ff); */
+  background-size: cover;
+}
+#banner .banner-text {
+  position: relative;
+  top: -430px;
+  left: 74px;
+  color: #fefefe;
+  font-size: 40px;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+.wrap {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  max-width: 1200px;
+  margin: 18px auto;
+}
+.main {
+  flex: 1;
+}
+.sidebar {
+  width: 320px;
+}
+
+.notice {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  margin-bottom: 18px;
+  animation: fadeUp 0.6s ease both;
+}
+.notice h2 {
+  margin: 0 0 8px 0;
+}
+.notice ul {
+  margin: 0 0 8px 0;
+  padding-left: 18px;
+  color: #2b2b2b;
+}
+.news {
+  background: #f3f3f3;
+  padding: 8px;
+  border-radius: 4px;
+  color: #444;
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  box-shadow: 0 8px 20px rgba(33, 33, 33, 0.03);
+  transition: transform 0.25s, box-shadow 0.25s;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(33, 33, 33, 0.08);
+}
+.card-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), #7fbf7f);
+  margin-bottom: 8px;
+}
+.card h3 {
+  margin: 4px 0 8px 0;
+  font-size: 16px;
+}
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #666;
+}
+
+.staffs {
+  position: sticky;
+  top: 20px;
+}
+.staff-card {
+  display: flex;
+  gap: 12px;
+  height: 200px;
+  align-items: center;
+  padding: 10px;
+  background: var(--card);
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  transition: all 0.2s;
+}
+.staff-card:hover {
+  transform: translateX(6px);
+}
+
+.staff-card img    {
+  width: 100px;
+  height: auto;
+  border-radius : 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}
+
+.staff-card img .avatar1 {
+  width: 100px;
+  height: auto;
+  border-radius : 6px;
+}   
+.staff-card img .avatar2 {
+  width: 100px;
+  height: auto;
+  border-radius : 6px;
+}
+.staff-card img .avatar3 {
+  width: 100px;
+  height: auto;
+  border-radius : 6px;
+}
+.staff-card img .avatar4 {
+  width: 100px;
+  height: auto;
+  border-radius : 6px;
+}
+.staff-card img .avatar5 {
+  width: 100px;
+  height: auto;
+  border-radius : 6px;
+}
+.staff-card .meta {
+  flex: 1;
+}   
+.staff-card .meta strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.meta small {
+  display: block;
+  color: #888;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .wrap {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}
