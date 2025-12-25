@@ -11,8 +11,12 @@
 }
 body {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
   background: #f6f6f6;
   color: #333;
+  width: 100vw;
+  overflow-x: hidden;
 }
 .site-header .topbar {
   display: flex;
@@ -76,6 +80,11 @@ body {
   transform: translateY(-2px);
   color: var(--brand);
 }
+
+.banner {
+  position: relative;
+}
+
 #banner img {
   width: 100%;
   height: auto;
@@ -85,10 +94,11 @@ body {
 #banner .banner-text {
   position: relative;
   top: -430px;
-  left: 74px;
+  left: 30px;
   color: #fefefe;
   font-size: 40px;
   font-weight: 700;
+  width: fit-content;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 .wrap {
@@ -184,17 +194,17 @@ body {
   transform: translateX(6px);
 }
 
-.staff-card img    {
+.staff-card img {
   width: 100px;
   height: auto;
-  border-radius : 6px;
+  border-radius: 6px;
   -webkit-border-radius: 6px;
   -moz-border-radius: 6px;
   -ms-border-radius: 6px;
   -o-border-radius: 6px;
 }
 
-.staff-card img .avatar1 {
+/* .staff-card img .avatar1 {
   width: 100px;
   height: auto;
   border-radius : 6px;
@@ -218,10 +228,10 @@ body {
   width: 100px;
   height: auto;
   border-radius : 6px;
-}
+} */
 .staff-card .meta {
   flex: 1;
-}   
+}
 .staff-card .meta strong {
   display: block;
   font-size: 16px;

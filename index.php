@@ -55,8 +55,9 @@ require_once __DIR__ . '/header.php';
                     <div class="staff-info">
                         <div class="name">Dr. Yunus, Honourable Chief Adviser</div>
                         <div class="position">Chief_Adviser</div>
-
                     </div>
+                </div>
+                <div class="staff-card">
                     <div class="avatar2">
                         <img src="assets/Images/Education_Adviser.png" alt="Education_Adviser Avatar">
                     </div>
@@ -65,6 +66,8 @@ require_once __DIR__ . '/header.php';
                         <div class="position">Education_Adviser</div>
 
                     </div>
+                </div>
+                <div class="staff-card">
                     <div class="avatar3">
                         <img src="assets/Images/Director_General.png" alt="Director_General Avatar">
                     </div>
@@ -73,6 +76,8 @@ require_once __DIR__ . '/header.php';
                         <div class="position">Director_General</div>
 
                     </div>
+                </div>
+                <div class="staff-card">
                     <div class="avatar4">
                         <img src="assets/Images/Principal.png" alt="Principal Avatar">
                     </div>
@@ -81,6 +86,8 @@ require_once __DIR__ . '/header.php';
                         <div class="position">Principal</div>
 
                     </div>
+                </div>
+                <div class="staff-card">
                     <div class="avatar5">
                         <img src="assets/Images/Vice-Principal.png" alt="Vice-Principal Avatar">
                     </div>
